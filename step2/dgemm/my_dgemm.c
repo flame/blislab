@@ -122,7 +122,6 @@ void bl_macro_kernel(
         int    ldc
         )
 {
-    int bl_ic_nt;
     int    i, ii, j;
     aux_t  aux;
     char *str;
